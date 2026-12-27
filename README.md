@@ -56,6 +56,7 @@ A curated list of awesome Universal Commerce Protocol (UCP) resources, tools, an
 - [UCP Demo Playground](https://ucp-demo.web.app) - Community-created playground demo built using Google's guide
 - ✅ [UCP Lighthouse](https://ucp.rest) - Validate UCP & Community payloads. The ultimate OpenAI / ChatGPT Agentic Commerce schema validator to ensure your products are ready for the AI era.
 - ☁️🛠️ [UCP Doctor](https://doctor.awesomeucp.com) - Diagnostic tool for validating Universal Commerce Protocol implementations
+- 🛒 [AgentCart](https://github.com/emirflux/agentcart) - MIT zero-dep Node 18+ CLI running 3 commerce agents (Buyer, Auditor/KYA, Settlement) with a virtual wallet that probes live /.well-known/ucp, A2A, JSON-LD, /llms.txt, and HTTP 403 blocks ([live sandbox](https://ornitorank.me/arena)).
 
 <br>
 
