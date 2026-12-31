@@ -86,6 +86,7 @@ A curated list of awesome Universal Commerce Protocol (UCP) resources, tools, an
 ## Use Cases
 
 - 🛍️🤖 [UCP Shopping Agent](https://github.com/Upsonic/UCP-Agent) - AI shopping assistant that demonstrates the full UCP purchasing flow
+- 📦🤖 [WareRushAI](https://warerushai.com/solutions/b2b-wholesale-marketplace) - Agent-ready merchant inventory sync, structured multi-channel product catalogs, and automated B2B & retail order fulfillment
 
 <br>
 
